@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Explore the portfolio, projects, and skills of Your Name, a front-end developer."
+    />
+    <meta name="theme-color" content="#111827" />
+    <title>Your Name | Front-End Developer</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header">
+      <a class="site-name" href="#home">Your Name</a>
+      <nav aria-label="Main navigation">
+        <details class="nav-menu" open>
+          <summary>Menu</summary>
+          <ul>
+            <li><a href="#about-me">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </details>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <section id="home" aria-labelledby="intro-heading">
+        <p class="eyebrow">Front-End Developer</p>
+        <h1 id="intro-heading">Thoughtful digital experiences, built for people.</h1>
+        <p>
+          I’m Your Name, a front-end developer who enjoys turning ideas into
+          accessible, useful, and engaging websites.
+        </p>
+        <a href="#projects">Explore my projects</a>
+      </section>
+
+      <section id="about-me" aria-labelledby="about-heading">
+        <h2 id="about-heading">About me</h2>
+        <p>
+          I’m a developer interested in creating clear, responsive web
+          experiences. I enjoy learning new tools, solving practical problems,
+          and paying attention to the details that make a site easier to use.
+        </p>
+      </section>
+
+      <section id="projects" aria-labelledby="projects-heading">
+        <h2 id="projects-heading">Selected projects</h2>
+        <p>A few examples of the work I’m building and the skills I’m developing.</p>
+
+        <div class="project-filters" role="group" aria-label="Filter projects">
+          <button type="button" data-filter="all" aria-pressed="true">All projects</button>
+          <button type="button" data-filter="web" aria-pressed="false">Web</button>
+          <button type="button" data-filter="javascript" aria-pressed="false">JavaScript</button>
+        </div>
+        <p id="project-status" class="visually-hidden" role="status" aria-live="polite"></p>
+
+        <div class="project-list">
+          <article class="project-card" data-category="web">
+            <figure>
+              <button
+                class="project-preview"
+                type="button"
+                data-project-preview
+                aria-haspopup="dialog"
+                aria-controls="project-lightbox"
+                aria-label="View preview of Responsive Landing Page"
+              >
+                <span aria-hidden="true">01</span>
+              </button>
+              <figcaption>Responsive landing page</figcaption>
+            </figure>
+            <h3>Responsive Landing Page</h3>
+            <p class="project-summary">
+              A mobile-friendly landing page focused on clear content,
+              straightforward navigation, and accessible interactions.
+            </p>
+            <p><strong>Built with:</strong> HTML, CSS, JavaScript</p>
+          </article>
+
+          <article class="project-card" data-category="javascript">
+            <figure>
+              <button
+                class="project-preview"
+                type="button"
+                data-project-preview
+                aria-haspopup="dialog"
+                aria-controls="project-lightbox"
+                aria-label="View preview of Personal Task Planner"
+              >
+                <span aria-hidden="true">02</span>
+              </button>
+              <figcaption>Personal task planner</figcaption>
+            </figure>
+            <h3>Personal Task Planner</h3>
+            <p class="project-summary">
+              A simple task-planning interface designed to make everyday
+              to-dos easy to review and organize.
+            </p>
+            <p><strong>Built with:</strong> HTML, CSS, JavaScript</p>
+          </article>
+
+          <article class="project-card" data-category="web">
+            <figure>
+              <button
+                class="project-preview"
+                type="button"
+                data-project-preview
+                aria-haspopup="dialog"
+                aria-controls="project-lightbox"
+                aria-label="View preview of Community Events Directory"
+              >
+                <span aria-hidden="true">03</span>
+              </button>
+              <figcaption>Community events directory</figcaption>
+            </figure>
+            <h3>Community Events Directory</h3>
+            <p class="project-summary">
+              A browsable directory concept that helps people discover local
+              events and find the details they need.
+            </p>
+            <p><strong>Built with:</strong> HTML, CSS, JavaScript</p>
+          </article>
+        </div>
+
+        <dialog
+          id="project-lightbox"
+          class="project-lightbox"
+          aria-labelledby="lightbox-title"
+          aria-describedby="lightbox-description"
+        >
+          <div class="lightbox-content">
+            <button class="lightbox-close" type="button" aria-label="Close project preview">
+              Close
+            </button>
+            <div class="project-preview project-preview-large" aria-hidden="true"></div>
+            <h2 id="lightbox-title">Project preview</h2>
+            <p id="lightbox-description"></p>
+          </div>
+        </dialog>
+      </section>
+
+      <section id="skills" aria-labelledby="skills-heading">
+        <h2 id="skills-heading">Skills</h2>
+        <ul>
+          <li>Semantic HTML</li>
+          <li>CSS and responsive layouts</li>
+          <li>JavaScript</li>
+          <li>Accessibility fundamentals</li>
+          <li>Git and GitHub</li>
+        </ul>
+      </section>
+
+      <section id="contact" aria-labelledby="contact-heading">
+        <h2 id="contact-heading">Get in touch</h2>
+        <p>Have a question or want to work together? Send me a message.</p>
+        <form action="mailto:your.email@example.com" method="post" enctype="text/plain" novalidate>
+          <div>
+            <label for="contact-name">Name</label>
+            <input
+              id="contact-name"
+              name="name"
+              type="text"
+              autocomplete="name"
+              aria-describedby="contact-name-error"
+              required
+            />
+            <span class="field-error" id="contact-name-error" hidden></span>
+          </div>
+          <div>
+            <label for="contact-email">Email</label>
+            <input
+              id="contact-email"
+              name="email"
+              type="email"
+              autocomplete="email"
+              aria-describedby="contact-email-error"
+              required
+            />
+            <span class="field-error" id="contact-email-error" hidden></span>
+          </div>
+          <div>
+            <label for="contact-message">Message</label>
+            <textarea
+              id="contact-message"
+              name="message"
+              rows="5"
+              aria-describedby="contact-message-error"
+              required
+            ></textarea>
+            <span class="field-error" id="contact-message-error" hidden></span>
+          </div>
+          <button type="submit">Send message</button>
+        </form>
+        <p id="contact-feedback" class="form-note" role="status" aria-live="polite"></p>
+        <p class="form-note">
+          Replace the example email address in the form with your own. Mail
+          links depend on the visitor having a compatible email app configured.
+        </p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>&copy; 2026 Your Name. All rights reserved.</p>
+      <a href="#home">Back to top</a>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
