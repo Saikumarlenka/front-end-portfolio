@@ -129,14 +129,14 @@ contactForm.addEventListener("input", (event) => {
 });
 
 contactForm.addEventListener("submit", (event) => {
+  event.preventDefault();
   const invalidFields = contactFields.filter((field) => !validateField(field));
   if (invalidFields.length > 0) {
-    event.preventDefault();
     contactFeedback.textContent = "Please correct the highlighted fields.";
     invalidFields[0].input.focus();
     return;
   }
 
   contactFeedback.textContent =
-    "Your message looks good. Your email app may open to send it.";
+    "Your message is valid, but this demo is not connected to a delivery service.";
 });
